@@ -22,8 +22,8 @@
   <a href="https://www.npmjs.com/package/@allons-y/postcss-licensing">
     <img src="https://img.shields.io/npm/dw/@allons-y/postcss-licensing.svg" alt="NPM downloads" height="20" />
   </a>
-  <a href="https://github.com/allonsy-studio/postcss-licensing/actions/workflows/testing.yml">
-    <img src="https://github.com/allonsy-studio/postcss-licensing/actions/workflows/testing.yml/badge.svg?branch=main" alt="Tests" height="20" />
+  <a href="https://github.com/allonsy-studio/postcss-licensing/actions">
+    <img src="https://img.shields.io/github/check-runs/allonsy-studio/postcss-licensing/main" alt="Checks" height="20" />
   </a>
   <a href="https://github.com/allonsy-studio/postcss-licensing/blob/main/LICENSE">
     <img src="https://img.shields.io/github/license/allonsy-studio/postcss-licensing.svg" alt="License" height="20" />
